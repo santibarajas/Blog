@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Voces Contra la Pobreza</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8fafc;
+    color:#333;
+}
+
+/* HERO */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:800px;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:#f59e0b;
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+/* NAV */
+
+nav{
+    position:sticky;
+    top:0;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    padding:15px;
+    z-index:999;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#1e293b;
+    font-weight:600;
+}
+
+/* SECCIONES */
+
+section{
+    padding:80px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    color:#0f172a;
+    font-size:2.5rem;
+}
+
+/* ACERCA */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:15px;
+}
+
+.about p{
+    line-height:1.8;
+}
+
+/* ESTADISTICAS */
+
+.stats{
+    background:#0f172a;
+    color:white;
+}
+
+.stats-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+}
+
+.stat{
+    text-align:center;
+}
+
+.stat h3{
+    font-size:3rem;
+    color:#f59e0b;
+}
+
+/* BLOG */
+
+.blog-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card-content h3{
+    margin-bottom:10px;
+}
+
+/* CONTACTO */
+
+.contact{
+    background:#e2e8f0;
+    text-align:center;
+}
+
+.contact p{
+    margin-top:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.8rem;
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header class="hero">
+
+<div class="hero-content">
+
+<h1>Voces Contra la Pobreza</h1>
+
+<p>
+Un espacio para informar, reflexionar y generar conciencia
+sobre uno de los desafíos sociales más importantes de nuestro tiempo.
+</p>
+
+<a href="#blog" class="btn">Explorar Blog</a>
+
+</div>
+
+</header>
+
+<nav>
+<ul>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#estadisticas">Datos</a></li>
+<li><a href="#blog">Blog</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+<section id="sobre">
+
+<div class="section-title">
+<h2>¿Qué es la pobreza?</h2>
+</div>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952">
+
+<div>
+<p>
+La pobreza es una situación en la que las personas no cuentan con los recursos
+suficientes para cubrir necesidades básicas como alimentación, vivienda,
+salud y educación.
+</p>
+
+<br>
+
+<p>
+Comprender sus causas y consecuencias es fundamental para construir
+una sociedad más equitativa y con mayores oportunidades para todos.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="estadisticas" class="stats">
+
+<div class="section-title">
+<h2>Datos Importantes</h2>
+</div>
+
+<div class="stats-container">
+
+<div class="stat">
+<h3>700M+</h3>
+<p>Personas viven en pobreza extrema en el mundo.</p>
+</div>
+
+<div class="stat">
+<h3>244M</h3>
+<p>Niños y jóvenes fuera de la escuela.</p>
+</div>
+
+<div class="stat">
+<h3>1 de cada 10</h3>
+<p>Personas vive con ingresos insuficientes.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="blog">
+
+<div class="section-title">
+<h2>Entradas del Blog</h2>
+</div>
+
+<div class="blog-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80">
+<div class="card-content">
+<h3>La relación entre educación y pobreza</h3>
+<p>Cómo el acceso a la educación puede romper ciclos de desigualdad.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="imagen2.jpg"
+class="card-content">
+<h3>La pobreza en México</h3>
+<p>Principales causas y desafíos que enfrenta la población.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+<div class="card-content">
+<h3>Acciones para generar un cambio</h3>
+<p>Ideas y proyectos en los que los jóvenes pueden participar.</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="contacto" class="contact">
+
+<div class="section-title">
+<h2>Contacto</h2>
+</div>
+
+<p>📧 vocescontralapobreza@gmail.com</p>
+<p>🌎 Proyecto Escolar 2026</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 Voces Contra la Pobreza | Conciencia, Educación y Acción</p>
+
+</footer>
+
+</body>
+</html>
